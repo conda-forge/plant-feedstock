@@ -1,5 +1,5 @@
 {% set name = "plant" %}
-{% set version = "0.8.6" %}
+{% set version = "0.8.7" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://gitlab.com/plant/plant/-/archive/v{{ version }}/plant-v{{ version }}.tar.gz
-  sha256: 2d7d0a5a18f469d4e307024abcb5d41b49ea7c3acff711b320831a5f39c8ae0f
+  sha256: 54380fedd1d54d55e1c9d85c5732493384be903ec794677de860dbdfce572b86
 
 build:
   noarch: python
